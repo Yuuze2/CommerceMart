@@ -1,0 +1,232 @@
+{
+  "baseline": {
+    "spark": "4.0.1",
+    "copies": 1,
+    "input_rows": {
+      "shops": 2,
+      "products": 24,
+      "orders": 576,
+      "order_items": 768,
+      "refunds": 204
+    },
+    "paid_items": 684,
+    "paid_orders": 516,
+    "sales": "107635.00",
+    "refund_amount": "8380.62",
+    "successful_inputs": 156,
+    "refund_facts": 120,
+    "duplicates_removed": 36,
+    "dws_recomputed": [
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "dim_hash": "28d922a3d8786d7f347a74c377153f5e6dba039e71883a15a5d5093a05f64856",
+    "elapsed_seconds": 6.49
+  },
+  "late": {
+    "spark": "4.0.1",
+    "copies": 1,
+    "input_rows": {
+      "shops": 2,
+      "products": 24,
+      "orders": 576,
+      "order_items": 768,
+      "refunds": 207
+    },
+    "paid_items": 684,
+    "paid_orders": 516,
+    "sales": "107635.00",
+    "refund_amount": "8385.87",
+    "successful_inputs": 159,
+    "refund_facts": 122,
+    "duplicates_removed": 37,
+    "dws_recomputed": [
+      "2026-05",
+      "2026-06"
+    ],
+    "dim_hash": "28d922a3d8786d7f347a74c377153f5e6dba039e71883a15a5d5093a05f64856",
+    "elapsed_seconds": 3.5
+  },
+  "full": {
+    "spark": "4.0.1",
+    "copies": 1,
+    "input_rows": {
+      "shops": 2,
+      "products": 24,
+      "orders": 576,
+      "order_items": 768,
+      "refunds": 207
+    },
+    "paid_items": 684,
+    "paid_orders": 516,
+    "sales": "107635.00",
+    "refund_amount": "8385.87",
+    "successful_inputs": 159,
+    "refund_facts": 122,
+    "duplicates_removed": 37,
+    "dws_recomputed": [
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "dim_hash": "28d922a3d8786d7f347a74c377153f5e6dba039e71883a15a5d5093a05f64856",
+    "elapsed_seconds": 2.88
+  },
+  "repeat": {
+    "spark": "4.0.1",
+    "copies": 1,
+    "input_rows": {
+      "shops": 2,
+      "products": 24,
+      "orders": 576,
+      "order_items": 768,
+      "refunds": 207
+    },
+    "paid_items": 684,
+    "paid_orders": 516,
+    "sales": "107635.00",
+    "refund_amount": "8385.87",
+    "successful_inputs": 159,
+    "refund_facts": 122,
+    "duplicates_removed": 37,
+    "dws_recomputed": [],
+    "dim_hash": "28d922a3d8786d7f347a74c377153f5e6dba039e71883a15a5d5093a05f64856",
+    "elapsed_seconds": 2.83
+  },
+  "reverted": {
+    "spark": "4.0.1",
+    "copies": 1,
+    "input_rows": {
+      "shops": 2,
+      "products": 24,
+      "orders": 576,
+      "order_items": 768,
+      "refunds": 204
+    },
+    "paid_items": 684,
+    "paid_orders": 516,
+    "sales": "107635.00",
+    "refund_amount": "8380.62",
+    "successful_inputs": 156,
+    "refund_facts": 120,
+    "duplicates_removed": 36,
+    "dws_recomputed": [
+      "2026-05",
+      "2026-06"
+    ],
+    "dim_hash": "28d922a3d8786d7f347a74c377153f5e6dba039e71883a15a5d5093a05f64856",
+    "elapsed_seconds": 3.01
+  },
+  "comparison": {
+    "may_before": {
+      "shop_id": 1,
+      "category": null,
+      "sales": "8014.50",
+      "paid_orders": 43,
+      "units": 57,
+      "refunded_orders": 8,
+      "refund_amount": "637.76",
+      "refund_count": 10,
+      "shop_name": "杭州旗舰店",
+      "previous_sales": null,
+      "net_sales": "7376.74",
+      "average_order": "186.38",
+      "refund_rate": "0.186047",
+      "growth_rate": null,
+      "period": "2026-05"
+    },
+    "may_after": {
+      "shop_id": 1,
+      "category": null,
+      "sales": "8014.50",
+      "paid_orders": 43,
+      "units": 57,
+      "refunded_orders": 9,
+      "refund_amount": "637.76",
+      "refund_count": 10,
+      "shop_name": "杭州旗舰店",
+      "previous_sales": null,
+      "net_sales": "7376.74",
+      "average_order": "186.38",
+      "refund_rate": "0.209302",
+      "growth_rate": null,
+      "period": "2026-05"
+    },
+    "june_before": {
+      "shop_id": 1,
+      "category": null,
+      "sales": "10344.50",
+      "paid_orders": 43,
+      "units": 57,
+      "refunded_orders": 8,
+      "refund_amount": "662.26",
+      "refund_count": 10,
+      "shop_name": "杭州旗舰店",
+      "previous_sales": "8014.50",
+      "net_sales": "9682.24",
+      "average_order": "240.57",
+      "refund_rate": "0.186047",
+      "growth_rate": "0.290723",
+      "period": "2026-06"
+    },
+    "june_after": {
+      "shop_id": 1,
+      "category": null,
+      "sales": "10344.50",
+      "paid_orders": 43,
+      "units": 57,
+      "refunded_orders": 8,
+      "refund_amount": "667.51",
+      "refund_count": 12,
+      "shop_name": "杭州旗舰店",
+      "previous_sales": "8014.50",
+      "net_sales": "9676.99",
+      "average_order": "240.57",
+      "refund_rate": "0.186047",
+      "growth_rate": "0.290723",
+      "period": "2026-06"
+    }
+  },
+  "incremental_equals_full": true,
+  "rerun_stable": true,
+  "deletion_restores_baseline": true,
+  "over_refund_blocked": true,
+  "scaled": {
+    "spark": "4.0.1",
+    "copies": 2000,
+    "input_rows": {
+      "shops": 2,
+      "products": 24,
+      "orders": 1152000,
+      "order_items": 1536000,
+      "refunds": 408000
+    },
+    "paid_items": 1368000,
+    "paid_orders": 1032000,
+    "sales": "215270000.00",
+    "refund_amount": "16761240.00",
+    "successful_inputs": 312000,
+    "refund_facts": 240000,
+    "duplicates_removed": 72000,
+    "dws_recomputed": [
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11"
+    ],
+    "dim_hash": "28d922a3d8786d7f347a74c377153f5e6dba039e71883a15a5d5093a05f64856",
+    "elapsed_seconds": 13.27
+  }
+}

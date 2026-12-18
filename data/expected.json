@@ -1,0 +1,295 @@
+[
+  {
+    "id": "Q01",
+    "question": "上个月的销售额是多少？结果列为 sales。",
+    "expected": [
+      {
+        "sales": "8441.50"
+      }
+    ]
+  },
+  {
+    "id": "Q02",
+    "question": "上个月的支付订单数是多少？结果列为 paid_orders。",
+    "expected": [
+      {
+        "paid_orders": "43"
+      }
+    ]
+  },
+  {
+    "id": "Q03",
+    "question": "上个月的平均客单价是多少？结果列为 average_order。",
+    "expected": [
+      {
+        "average_order": "196.31"
+      }
+    ]
+  },
+  {
+    "id": "Q04",
+    "question": "上个月各品类的销售额是多少？包含零销售品类，结果列 category、sales。",
+    "expected": [
+      {
+        "category": "家居",
+        "sales": "3849.50"
+      },
+      {
+        "category": "数码",
+        "sales": "2159.00"
+      },
+      {
+        "category": "新品",
+        "sales": "0.00"
+      },
+      {
+        "category": "服饰",
+        "sales": "2433.00"
+      }
+    ]
+  },
+  {
+    "id": "Q05",
+    "question": "上个月成功退款金额是多少？按退款成功时间统计，结果列 refund_amount。",
+    "expected": [
+      {
+        "refund_amount": "598.26"
+      }
+    ]
+  },
+  {
+    "id": "Q06",
+    "question": "上个月支付订单的订单退款率是多少？截至参考日期，结果列 refund_rate，保留6位小数。",
+    "expected": [
+      {
+        "refund_rate": "0.186047"
+      }
+    ]
+  },
+  {
+    "id": "Q07",
+    "question": "2026年5月至10月各月销售额是多少？结果列 month（YYYY-MM）、sales。",
+    "expected": [
+      {
+        "month": "2026-05",
+        "sales": "8014.50"
+      },
+      {
+        "month": "2026-06",
+        "sales": "10344.50"
+      },
+      {
+        "month": "2026-07",
+        "sales": "7818.50"
+      },
+      {
+        "month": "2026-08",
+        "sales": "9141.50"
+      },
+      {
+        "month": "2026-09",
+        "sales": "9433.50"
+      },
+      {
+        "month": "2026-10",
+        "sales": "8441.50"
+      }
+    ]
+  },
+  {
+    "id": "Q08",
+    "question": "2026年5月至10月各月支付订单数是多少？结果列 month（YYYY-MM）、paid_orders。",
+    "expected": [
+      {
+        "month": "2026-05",
+        "paid_orders": "43"
+      },
+      {
+        "month": "2026-06",
+        "paid_orders": "43"
+      },
+      {
+        "month": "2026-07",
+        "paid_orders": "43"
+      },
+      {
+        "month": "2026-08",
+        "paid_orders": "43"
+      },
+      {
+        "month": "2026-09",
+        "paid_orders": "43"
+      },
+      {
+        "month": "2026-10",
+        "paid_orders": "43"
+      }
+    ]
+  },
+  {
+    "id": "Q09",
+    "question": "上个月销售额最高的5个商品是什么？销售额相同按商品名称升序，结果列 product_name、sales。",
+    "expected": [
+      {
+        "product_name": "家居商品3",
+        "sales": "1566.50"
+      },
+      {
+        "product_name": "家居商品1",
+        "sales": "1427.50"
+      },
+      {
+        "product_name": "数码商品3",
+        "sales": "1394.50"
+      },
+      {
+        "product_name": "服饰商品1",
+        "sales": "981.50"
+      },
+      {
+        "product_name": "家居商品2",
+        "sales": "855.50"
+      }
+    ]
+  },
+  {
+    "id": "Q10",
+    "question": "上个月各品类支付订单数是多少？仅列有支付订单的品类，结果列 category、paid_orders。",
+    "expected": [
+      {
+        "category": "家居",
+        "paid_orders": "29"
+      },
+      {
+        "category": "数码",
+        "paid_orders": "14"
+      },
+      {
+        "category": "服饰",
+        "paid_orders": "14"
+      }
+    ]
+  },
+  {
+    "id": "Q11",
+    "question": "上个月期间净销售额是多少？销售额按支付时间，退款按成功时间，结果列 net_sales。",
+    "expected": [
+      {
+        "net_sales": "7843.24"
+      }
+    ]
+  },
+  {
+    "id": "Q12",
+    "question": "比较2026年9月、10月销售额，逐月返回 month（YYYY-MM）、sales。",
+    "expected": [
+      {
+        "month": "2026-09",
+        "sales": "9433.50"
+      },
+      {
+        "month": "2026-10",
+        "sales": "8441.50"
+      }
+    ]
+  },
+  {
+    "id": "Q13",
+    "question": "2026年11月1日到12日的支付订单数是多少？结果列 paid_orders。",
+    "expected": [
+      {
+        "paid_orders": "0"
+      }
+    ]
+  },
+  {
+    "id": "Q14",
+    "question": "2026年11月1日到12日的平均客单价是多少？无支付订单时返回NULL，结果列 average_order。",
+    "expected": [
+      {
+        "average_order": null
+      }
+    ]
+  },
+  {
+    "id": "Q15",
+    "question": "上个月各品类成功退款金额是多少？按退款时间，仅列有退款品类，结果列 category、refund_amount。",
+    "expected": [
+      {
+        "category": "家居",
+        "refund_amount": "177.50"
+      },
+      {
+        "category": "数码",
+        "refund_amount": "216.76"
+      },
+      {
+        "category": "服饰",
+        "refund_amount": "204.00"
+      }
+    ]
+  },
+  {
+    "id": "Q16",
+    "question": "上个月成功退款的外部退款单数是多少？按成功时间去重，结果列 refund_count。",
+    "expected": [
+      {
+        "refund_count": "10"
+      }
+    ]
+  },
+  {
+    "id": "Q17",
+    "question": "上个月各品类已支付商品件数是多少？仅列有销售品类，结果列 category、units。",
+    "expected": [
+      {
+        "category": "家居",
+        "units": "29"
+      },
+      {
+        "category": "数码",
+        "units": "14"
+      },
+      {
+        "category": "服饰",
+        "units": "14"
+      }
+    ]
+  },
+  {
+    "id": "Q18",
+    "question": "2026年10月相比9月的销售额环比增长率是多少？结果列 growth_rate，保留6位小数。",
+    "expected": [
+      {
+        "growth_rate": "-0.105157"
+      }
+    ]
+  },
+  {
+    "id": "Q19",
+    "question": "上个月新品品类销售额是多少？没有支付记录按0统计，结果列 sales。",
+    "expected": [
+      {
+        "sales": "0.00"
+      }
+    ]
+  },
+  {
+    "id": "Q20",
+    "question": "上个月各品类订单退款率是多少？仅列有支付订单的品类，截至参考日期，结果列 category、refund_rate，保留6位小数。",
+    "expected": [
+      {
+        "category": "家居",
+        "refund_rate": "0.137931"
+      },
+      {
+        "category": "数码",
+        "refund_rate": "0.142857"
+      },
+      {
+        "category": "服饰",
+        "refund_rate": "0.142857"
+      }
+    ]
+  }
+]
